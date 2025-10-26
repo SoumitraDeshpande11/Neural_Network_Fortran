@@ -1,0 +1,44 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+neural_net
+neural_net_phase2
+neural_net_phase3_4
+
+# Fortran specific
+*.i90
+
+# Editor and IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Model files (binary outputs from training)
+*.bin
+
+# Log files
+*.log
